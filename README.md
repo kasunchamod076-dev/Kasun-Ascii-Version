@@ -40,23 +40,34 @@ Mobile:
 
 This project reads pixel data from `face.png` with `getImageData` and loads Three.js (`0.170.0`) as an ES module from jsDelivr. Opening `index.html` directly with `file://` will trigger browser CORS restrictions, so serve the folder over HTTP.
 
-Using Python:
+Step-by-step instructions:
+
+1. Clone the repository (or click Code > Download ZIP on GitHub and extract it):
 
 ```bash
-git clone -b Development https://github.com/kasunchamod076-dev/Kasun-Ascii-Version.git
+git clone https://github.com/kasunchamod076-dev/Kasun-Ascii-Version.git
+```
+
+2. Open a terminal inside the project folder:
+
+```bash
 cd Kasun-Ascii-Version
+```
+
+3. Start a local HTTP server using Python:
+
+```bash
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in your browser. If `python` is not found on Windows, use `py -m http.server 8000`. On macOS or Linux, use `python3 -m http.server 8000`.
+   - On Windows, if `python` is not recognized, run `py -m http.server 8000`.
+   - On macOS or Linux, run `python3 -m http.server 8000`.
+   - With Node.js instead of Python, run `npx --yes serve .`.
+   - In VS Code, you can also right-click `index.html` and select Open with Live Server.
 
-Using Node.js:
+4. Open `http://localhost:8000` in your browser. Wait a couple of seconds for the code scroll intro and portrait animation to play. Click or tap the face to show or hide the message.
 
-```bash
-npx --yes serve .
-```
-
-You can also use the VS Code Live Server extension on `index.html`.
+5. To stop the server when you are done, press `Ctrl + C` in the terminal.
 
 Optional URL parameters for previewing specific moments:
 
